@@ -53,7 +53,7 @@ The platform will roll out in **two phases**:
 # Use Case Templates
 
 
-## Login with OTP**
+## **Login with OTP**
 
 | **Name**             | Login with OTP                         |
 |-----------------------|----------------------------------------|
@@ -66,7 +66,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-## Search for a Product**
+## **Search for a Product**
 
 | **Name**             | Search for a Product                  |
 |-----------------------|----------------------------------------|
@@ -79,7 +79,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-## Notify Traders**
+## **Notify Traders**
 
 | **Name**             | Notify Traders                        |
 |-----------------------|----------------------------------------|
@@ -92,7 +92,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-## Trader Product Entry**
+## **Trader Product Entry**
 
 | **Name**             | Trader Product Entry                  |
 |-----------------------|----------------------------------------|
@@ -105,7 +105,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-## Identify False Products**
+## **Identify False Products**
 
 | **Name**             | Identify False Products               |
 |-----------------------|----------------------------------------|
@@ -118,7 +118,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-## View Profiles (Phase 2)**
+## **View Profiles (Phase 2)**
 
 | **Name**             | View Trader Profiles                  |
 |-----------------------|----------------------------------------|
