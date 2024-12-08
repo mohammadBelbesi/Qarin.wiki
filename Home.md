@@ -1,4 +1,4 @@
-#Welcome to the Karen wiki!
+# Welcome to the Karen wiki!
 
 ## **Introduction to our Project**
 
