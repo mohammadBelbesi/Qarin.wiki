@@ -50,26 +50,3 @@ The platform will roll out in **two phases**:
 5. The system enforces strict data security, including OTP-based authentication.
 6. The platform targets users aged 18 and above.
 
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Here is an updated version of your GitHub wiki content tailored to your new project description:</p>
-<hr>
-<h2>Use Case Templates</h2>
-<h3><strong>Use Case: Login with OTP</strong></h3>
-
-Name | Login with OTP
--- | --
-Brief Description | The actor logs in using a one-time password (OTP) sent to their phone.
-Actors | Client, Trader
-Preconditions | The actor is registered in the system with a valid phone number.
-Basic Flow | 1. The actor opens the application.2. The actor enters their phone number.3. The system sends an OTP to the actor's phone.4. The actor enters the OTP.5. The system validates the OTP and grants access.
-Exception Flow | 3a. If the phone number is invalid, the system displays an error message.4a. If the OTP is incorrect or expired, the system prompts the actor to retry.
-Postcondition | The actor gains access to the application.
-
-
-<p>This updated wiki structure fits the scope of your new project.</p></body></html><!--EndFragment-->
-</body>
-</html>
-
-
