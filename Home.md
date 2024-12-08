@@ -1,6 +1,6 @@
-Welcome to the Karen wiki!
+###Welcome to the Karen wiki!
 
-## **Introduction to our Project**
+### **Introduction to our Project**
 
 ### **A Brief Description of the Problem**
 Efficient communication and product identification between traders, clients, and shipping companies is often challenging, leading to missed opportunities, delays, and inefficiencies. With no unified platform to streamline this process, traders struggle to showcase products effectively, and clients face difficulty finding reliable offers and accurate product information.
@@ -23,9 +23,9 @@ The platform will roll out in **two phases**:
 
 ---
 
-## **Requirements**
+### **Requirements**
 
-### **Functional Requirements**
+## **Functional Requirements**
 1. The user can create an account via OTP authentication.
 2. The user can log into the system using a phone number and OTP.
 3. The client can search for products using one of the following methods:
@@ -42,17 +42,18 @@ The platform will roll out in **two phases**:
 10. Users can view offers and product details.
 11. Traders can maintain and update their profiles.
 
-### **Non-Functional Requirements**
+## **Non-Functional Requirements**
 1. The system is available 24/7 to ensure uninterrupted service.
 2. The platform supports three languages: Arabic, Hebrew, and English.
 3. The platform supports dark mode for user accessibility.
 4. The platform is optimized for mobile devices and is user-friendly.
 5. The system enforces strict data security, including OTP-based authentication.
 6. The platform targets users aged 18 and above.
-## Use Case Templates
+
+### Use Case Templates
 
 
-### **Use Case: Login with OTP**
+## Login with OTP**
 
 | **Name**             | Login with OTP                         |
 |-----------------------|----------------------------------------|
@@ -65,7 +66,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### **Use Case: Search for a Product**
+## Search for a Product**
 
 | **Name**             | Search for a Product                  |
 |-----------------------|----------------------------------------|
@@ -78,7 +79,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### **Use Case: Notify Traders**
+## Notify Traders**
 
 | **Name**             | Notify Traders                        |
 |-----------------------|----------------------------------------|
@@ -91,7 +92,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### **Use Case: Trader Product Entry**
+## Trader Product Entry**
 
 | **Name**             | Trader Product Entry                  |
 |-----------------------|----------------------------------------|
@@ -104,7 +105,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### **Use Case: Identify False Products**
+## Identify False Products**
 
 | **Name**             | Identify False Products               |
 |-----------------------|----------------------------------------|
@@ -117,7 +118,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### **Use Case: View Profiles (Phase 2)**
+## View Profiles (Phase 2)**
 
 | **Name**             | View Trader Profiles                  |
 |-----------------------|----------------------------------------|
@@ -130,7 +131,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-## Risk Assessments
+### Risk Assessments
 
 | # | Risk Type          | Risk                                | Severity (1-3) | Probability (1-3) | Response / Prevention Program                          |
 |---|--------------------|-------------------------------------|----------------|--------------------|-------------------------------------------------------|
