@@ -1,6 +1,6 @@
-###Welcome to the Karen wiki!
+#Welcome to the Karen wiki!
 
-### **Introduction to our Project**
+## **Introduction to our Project**
 
 ### **A Brief Description of the Problem**
 Efficient communication and product identification between traders, clients, and shipping companies is often challenging, leading to missed opportunities, delays, and inefficiencies. With no unified platform to streamline this process, traders struggle to showcase products effectively, and clients face difficulty finding reliable offers and accurate product information.
@@ -23,7 +23,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### **Requirements**
+# **Requirements**
 
 ## **Functional Requirements**
 1. The user can create an account via OTP authentication.
@@ -50,7 +50,7 @@ The platform will roll out in **two phases**:
 5. The system enforces strict data security, including OTP-based authentication.
 6. The platform targets users aged 18 and above.
 
-### Use Case Templates
+# Use Case Templates
 
 
 ## Login with OTP**
@@ -131,7 +131,7 @@ The platform will roll out in **two phases**:
 
 ---
 
-### Risk Assessments
+# Risk Assessments
 
 | # | Risk Type          | Risk                                | Severity (1-3) | Probability (1-3) | Response / Prevention Program                          |
 |---|--------------------|-------------------------------------|----------------|--------------------|-------------------------------------------------------|
