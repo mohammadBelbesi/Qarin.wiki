@@ -141,5 +141,3 @@ The platform will roll out in **two phases**:
 | 4 | User               | Low engagement from traders        | 2              | 3                  | Provide incentives for traders to actively participate. |
 | 5 | System Compatibility | Incompatibility with devices       | 3              | 2                  | Ensure cross-platform compatibility through testing.  |
 | 6 | Financial          | High SMS/WhatsApp costs            | 2              | 3                  | Optimize message frequency and explore cost-effective solutions. |
-
-This updated wiki structure fits the scope of your new project.
