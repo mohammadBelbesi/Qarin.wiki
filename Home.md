@@ -59,8 +59,7 @@ The platform will roll out in **two phases**:
 
 ## **Login with OTP**
 
-| **Name**             | Login with OTP                      
-    |
+| **Name**             | Login with OTP                      |
 |-----------------------|----------------------------------------|
 | **Brief Description**| The actor logs in using a one-time password (OTP) sent to their phone. |
 | **Actors**           | Client, Trader                        |
