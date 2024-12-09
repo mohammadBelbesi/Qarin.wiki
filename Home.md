@@ -51,7 +51,7 @@ The platform will roll out in **two phases**:
 6. The platform targets users aged 18 and above.
 
 ## System Design Specifications (SDS)
-###[Use case diagram.pdf](https://github.com/user-attachments/files/18067120/Use.case.diagram.-.Page.1.pdf)
+### [Use case diagram.pdf](https://github.com/user-attachments/files/18067120/Use.case.diagram.-.Page.1.pdf)
 ![Use case diagram](https://github.com/user-attachments/assets/51b003df-5966-4f01-9945-182f493f9b1c)
 
 
@@ -60,7 +60,7 @@ The platform will roll out in **two phases**:
 ## **Login with OTP**
 
 | **Name**             | Login with OTP                      
-|
+    |
 |-----------------------|----------------------------------------|
 | **Brief Description**| The actor logs in using a one-time password (OTP) sent to their phone. |
 | **Actors**           | Client, Trader                        |
