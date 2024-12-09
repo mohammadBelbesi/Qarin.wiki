@@ -51,8 +51,8 @@ The platform will roll out in **two phases**:
 6. The platform targets users aged 18 and above.
 
 ## System Design Specifications (SDS)
-### [Use case diagram - Page 1 (1).pdf](https://github.com/user-attachments/files/18067478/Use.case.diagram.-.Page.1.1.pdf)
-![Use case diagram - Page 1 (1)](https://github.com/user-attachments/assets/ed142f6d-191c-43b9-8a5a-635ec0c4f967)
+### [Use case diagram.pdf](https://github.com/user-attachments/files/18067478/Use.case.diagram.-.Page.1.1.pdf)
+![Use case diagram](https://github.com/user-attachments/assets/ed142f6d-191c-43b9-8a5a-635ec0c4f967)
 
 # Use Case Templates
 
