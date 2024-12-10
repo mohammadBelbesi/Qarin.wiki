@@ -1,4 +1,4 @@
-# Welcome to the Karen wiki!
+# Welcome to the Qarin wiki!
 
 ## **Introduction to our Project**
 
